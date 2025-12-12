@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;700&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply clean, premium default styling */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fcfcfc; /* Very light background */
+  color: #333;
+}
+
+/* Ensure headings use the custom display font */
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
